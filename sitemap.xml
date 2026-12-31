@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- TODO(sitemap): <loc> values are relative until the final host is known. The sitemap protocol expects absolute URLs, so after hosting prefix every <loc> with the site origin, e.g. https://FINAL-DOMAIN/tikrat-osek-patur-2027.html, and update the Sitemap line in robots.txt the same way. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://yitzhak2541-beep.github.io/osek-zair-2027-calc/</loc><lastmod>2026-12-31</lastmod><priority>1.0</priority></url>
+  <url><loc>index.html</loc><lastmod>2026-12-31</lastmod><priority>1.0</priority></url>
+  <url><loc>tikrat-osek-patur-2027.html</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
+  <url><loc>osek-patur-vs-murshe-2027.html</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
+  <url><loc>osek-zair-30-vs-actual.html</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
+  <url><loc>excel-osek-patur-guide.html</loc><lastmod>2026-12-31</lastmod><priority>0.8</priority></url>
 </urlset>
