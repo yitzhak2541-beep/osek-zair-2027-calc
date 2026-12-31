@@ -1,2 +1,14 @@
-# osek-zair-2027-calc
-מחשבון חינמי לעוסק פטור ועוסק זעיר 2027 | Free 2027 Israeli small-business tax &amp; turnover calculator
+# פריסת המחשבון החינמי (0 ₪) — השוואת מארחים והוראות
+
+## השוואת פתרונות אחסון חינמיים
+| פתרון | עלות | HTTPS + מהירות | אינדוקס בגוגל | הערות וחסרונות |
+|---|---|---|---|---|
+| **GitHub Pages (מומלץ!)** | 0 ₪ | כן (אוטומטי) | מצוין | מחובר כבר דרך GitHub connector! דורש אישור חד-פעמי ליצירת ריפו ציבורי `osek-zair-2027-calc` והפעלת Pages (~2 דק׳). |
+| **Cloudflare Pages** | 0 ₪ | כן + Web Analytics מובנה | מצוין | חינמי ללא הגבלת תעבורה, אבל דורש פתיחת חשבון Cloudflare (אישור משתמש). |
+| **Netlify Drop** | 0 ₪ | כן | טוב | גרירת תיקייה ב-30 שניות, אך קישור זמני נמחק אם לא פותחים חשבון חינמי. |
+| **Google Sites** | 0 ₪ | כן | בינוני | עיצוב מוגבל, JS מוטמע ב-iframe שפוגע ב-SEO של המחשבון. |
+
+## שלבי פריסה ב-GitHub Pages (ממתין לאישור — לא בוצע עדיין)
+1. המשתמש מאשר יצירת ריפו ציבורי חדש `osek-zair-2027-calc` בחשבון ה-GitHub המחובר.
+2. הסוכן מעלה את `index.html`, `robots.txt` ו-`sitemap.xml` מתוך `/workspace/capital-20ils/calculator-deploy/` ומפעיל GitHub Pages על ענף `main`.
+3. מתקבלת כתובת קבועה `https://yitzhak2541-beep.github.io/osek-zair-2027-calc/` — מגישים ב-Google Search Console לאינדוקס אורגני.

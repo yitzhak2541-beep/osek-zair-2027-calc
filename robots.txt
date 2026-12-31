@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://yitzhak2541-beep.github.io/osek-zair-2027-calc/sitemap.xml
+
